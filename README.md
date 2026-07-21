@@ -348,15 +348,3 @@ ___
 # Author
 
 **Rohan Mehta**
-
-BCA Student
-
-Aspiring Data Analyst
-
-Mumbai, India
-
-LinkedIn: (Add)
-
-GitHub: (Add)
-
-Email: (Optional)
